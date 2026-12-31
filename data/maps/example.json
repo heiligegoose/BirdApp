@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "new-source",
+    "name": "Name of the book, site or API",
+    "checked": true
+  },
+  "match": {
+    "Scientific name": "names.scientific",
+    "English name": "names.en"
+  },
+  "add_new_birds": false,
+  "fields": {
+    "Afrikaans name": "names.af",
+    "Length (cm)": "size_cm",
+    "Habitat": "text.af.habitat",
+    "Diet": "text.af.food",
+    "Breeding": "months.breeding",
+    "Group": {
+      "to": "group",
+      "values": {
+        "Raptors": "roofvoels",
+        "Waterbirds": "watervoels"
+      }
+    }
+  }
+}

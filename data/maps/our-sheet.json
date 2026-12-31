@@ -1,0 +1,41 @@
+{
+  "source": {
+    "id": "own-edit",
+    "name": "Edited by hand in birds.csv"
+  },
+  "match": {
+    "id": "id"
+  },
+  "mark_unchanged": false,
+  "fields": {
+    "names.af": "names.af",
+    "names.en": "names.en",
+    "names.scientific": "names.scientific",
+    "names.scientific_other": "names.scientific_other",
+    "external_ids.my_list_export": "external_ids.my_list_export",
+    "external_ids.ebird": "external_ids.ebird",
+    "group": "group",
+    "family": "family",
+    "size_cm": "size_cm",
+    "identify.size_step": "identify.size_step",
+    "identify.colours": "identify.colours",
+    "identify.seen_at": "identify.seen_at",
+    "months.present": "months.present",
+    "months.breeding": "months.breeding",
+    "text.af.sexes": "text.af.sexes",
+    "text.af.juvenile": "text.af.juvenile",
+    "text.af.status": "text.af.status",
+    "text.af.habitat": "text.af.habitat",
+    "text.af.food": "text.af.food",
+    "text.af.call": "text.af.call",
+    "text.en.sexes": "text.en.sexes",
+    "text.en.juvenile": "text.en.juvenile",
+    "text.en.status": "text.en.status",
+    "text.en.habitat": "text.en.habitat",
+    "text.en.food": "text.en.food",
+    "text.en.call": "text.en.call",
+    "media.picture": "media.picture",
+    "media.picture_is_outline": "media.picture_is_outline",
+    "media.call_audio": "media.call_audio"
+  }
+}

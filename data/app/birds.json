@@ -1,0 +1,5223 @@
+{
+ "format": 1,
+ "region": "southern-africa",
+ "sources": {
+  "claude-draft": {
+   "name": "Test data written by Claude from general knowledge",
+   "checked": false
+  },
+  "my-lists": {
+   "name": "Your own exported lists"
+  }
+ },
+ "groups": [
+  {
+   "id": "seevoels",
+   "name": {
+    "af": "Seevoëls",
+    "en": "Seabirds"
+   },
+   "colour": "#2a6680",
+   "families": [
+    {
+     "id": "pikkewyne",
+     "name": {
+      "af": "Pikkewyne"
+     }
+    }
+   ],
+   "picture": "pikkewyn.svg"
+  },
+  {
+   "id": "watervoels",
+   "name": {
+    "af": "Watervoëls",
+    "en": "Waterbirds"
+   },
+   "colour": "#28705f",
+   "families": [
+    {
+     "id": "eende",
+     "name": {
+      "af": "Eende en ganse"
+     }
+    },
+    {
+     "id": "ibisse",
+     "name": {
+      "af": "Ibisse"
+     }
+    },
+    {
+     "id": "reiers",
+     "name": {
+      "af": "Reiers"
+     }
+    }
+   ],
+   "picture": "reier.svg"
+  },
+  {
+   "id": "grondvoels",
+   "name": {
+    "af": "Grondvoëls",
+    "en": "Ground birds"
+   },
+   "colour": "#8a5f33",
+   "families": [
+    {
+     "id": "kraanvoels",
+     "name": {
+      "af": "Kraanvoëls"
+     }
+    },
+    {
+     "id": "tarentale",
+     "name": {
+      "af": "Tarentale"
+     }
+    }
+   ],
+   "picture": "tarentaal.svg"
+  },
+  {
+   "id": "roofvoels",
+   "name": {
+    "af": "Roofvoëls",
+    "en": "Birds of prey"
+   },
+   "colour": "#566b88",
+   "families": [
+    {
+     "id": "aasvoels",
+     "name": {
+      "af": "Aasvoëls",
+      "en": "Vultures"
+     },
+     "picture": "witrug.svg",
+     "hint": {
+      "af": "Baie breë vlerke, kort stert"
+     }
+    },
+    {
+     "id": "arende",
+     "name": {
+      "af": "Arende",
+      "en": "Eagles"
+     },
+     "picture": "g_arend.svg",
+     "hint": {
+      "af": "Groot, met lang, breë vlerke"
+     }
+    },
+    {
+     "id": "slangarende",
+     "name": {
+      "af": "Slangarende",
+      "en": "Snake eagles"
+     },
+     "picture": "g_slangarend.svg",
+     "hint": {
+      "af": "Bleek van onder, groot kop"
+     }
+    },
+    {
+     "id": "jakkalsvoels",
+     "name": {
+      "af": "Jakkalsvoëls",
+      "en": "Buzzards"
+     },
+     "picture": "g_jakkalsvoel.svg",
+     "hint": {
+      "af": "Breë vlerke, kort waaierstert"
+     }
+    },
+    {
+     "id": "sperwers",
+     "name": {
+      "af": "Sperwers",
+      "en": "Sparrowhawks, goshawks"
+     },
+     "picture": "g_sperwer.svg",
+     "hint": {
+      "af": "Kort, ronde vlerke, lang stert"
+     }
+    },
+    {
+     "id": "valke",
+     "name": {
+      "af": "Valke",
+      "en": "Falcons"
+     },
+     "picture": "g_valk.svg",
+     "hint": {
+      "af": "Smal, spits vlerke"
+     }
+    },
+    {
+     "id": "vleivalke",
+     "name": {
+      "af": "Vleivalke",
+      "en": "Harriers"
+     },
+     "picture": "g_vleivalk.svg",
+     "hint": {
+      "af": "Lang vlerke, sweef laag"
+     }
+    },
+    {
+     "id": "woue",
+     "name": {
+      "af": "Woue",
+      "en": "Kites"
+     },
+     "picture": "g_wou.svg",
+     "hint": {
+      "af": "Gevurkte stert"
+     }
+    },
+    {
+     "id": "visvalke",
+     "name": {
+      "af": "Visvalke",
+      "en": "Osprey"
+     },
+     "picture": "visarend.svg",
+     "hint": {
+      "af": "Duik voete eerste vir vis"
+     }
+    },
+    {
+     "id": "sekretarisvoels",
+     "name": {
+      "af": "Sekretarisvoëls",
+      "en": "Secretarybird"
+     },
+     "picture": "visarend.svg",
+     "hint": {
+      "af": "Lang bene, loop in die gras"
+     }
+    }
+   ],
+   "picture": "visarend.svg"
+  },
+  {
+   "id": "uile-en-naguile",
+   "name": {
+    "af": "Uile en naguile",
+    "en": "Owls and nightjars"
+   },
+   "colour": "#65508c",
+   "families": [
+    {
+     "id": "naguile",
+     "name": {
+      "af": "Naguile"
+     }
+    },
+    {
+     "id": "uile",
+     "name": {
+      "af": "Uile"
+     }
+    }
+   ],
+   "picture": "uil.svg"
+  },
+  {
+   "id": "duiwe-en-papegaaie",
+   "name": {
+    "af": "Duiwe en papegaaie",
+    "en": "Doves and parrots"
+   },
+   "colour": "#8c4658",
+   "families": [
+    {
+     "id": "duiwe",
+     "name": {
+      "af": "Duiwe"
+     }
+    },
+    {
+     "id": "papegaaie",
+     "name": {
+      "af": "Papegaaie"
+     }
+    }
+   ],
+   "picture": "parkiet.svg"
+  },
+  {
+   "id": "visvangers",
+   "name": {
+    "af": "Visvangers",
+    "en": "Kingfishers and rollers"
+   },
+   "colour": "#36713d",
+   "families": [
+    {
+     "id": "troupante",
+     "name": {
+      "af": "Troupante"
+     }
+    },
+    {
+     "id": "visvangers",
+     "name": {
+      "af": "Visvangers"
+     }
+    }
+   ],
+   "picture": "visvanger.svg"
+  },
+  {
+   "id": "swaels",
+   "name": {
+    "af": "Swaels en windswaels",
+    "en": "Swallows and swifts"
+   },
+   "colour": "#a2532c",
+   "families": [
+    {
+     "id": "swaels",
+     "name": {
+      "af": "Swaels"
+     }
+    }
+   ],
+   "picture": "swael.svg"
+  },
+  {
+   "id": "insekvreters",
+   "name": {
+    "af": "Insekvreters",
+    "en": "Insect-eaters"
+   },
+   "colour": "#46608f",
+   "families": [
+    {
+     "id": "bosbontrokkies",
+     "name": {
+      "af": "Bosbontrokkies"
+     }
+    },
+    {
+     "id": "bosloeries",
+     "name": {
+      "af": "Bosloeries"
+     }
+    },
+    {
+     "id": "breebekke",
+     "name": {
+      "af": "Breëbekke"
+     }
+    },
+    {
+     "id": "byvangers",
+     "name": {
+      "af": "Byvangers"
+     }
+    },
+    {
+     "id": "hoephoepe",
+     "name": {
+      "af": "Hoephoepe"
+     }
+    },
+    {
+     "id": "houtkappers",
+     "name": {
+      "af": "Houtkappers"
+     }
+    },
+    {
+     "id": "kapokvoels",
+     "name": {
+      "af": "Kapokvoëls"
+     }
+    },
+    {
+     "id": "kleinjantjies",
+     "name": {
+      "af": "Kleinjantjies"
+     }
+    },
+    {
+     "id": "kliplysters",
+     "name": {
+      "af": "Kliplysters"
+     }
+    },
+    {
+     "id": "laksmanne",
+     "name": {
+      "af": "Laksmanne"
+     }
+    },
+    {
+     "id": "nikators",
+     "name": {
+      "af": "Nikators"
+     }
+    },
+    {
+     "id": "sangers",
+     "name": {
+      "af": "Sangers"
+     }
+    },
+    {
+     "id": "skaapwagters",
+     "name": {
+      "af": "Skaapwagters"
+     }
+    },
+    {
+     "id": "spekvreters",
+     "name": {
+      "af": "Spekvreters"
+     }
+    },
+    {
+     "id": "tinktinkies",
+     "name": {
+      "af": "Tinktinkies"
+     }
+    },
+    {
+     "id": "vlieevangers",
+     "name": {
+      "af": "Vlieëvangers"
+     }
+    }
+   ],
+   "picture": "hoephoep.svg"
+  },
+  {
+   "id": "nektarvreters",
+   "name": {
+    "af": "Nektarvreters",
+    "en": "Nectar-feeders"
+   },
+   "colour": "#7d6420",
+   "families": [
+    {
+     "id": "suikerbekkies",
+     "name": {
+      "af": "Suikerbekkies"
+     }
+    }
+   ],
+   "picture": "suikerbekkie.svg"
+  },
+  {
+   "id": "saadvreters",
+   "name": {
+    "af": "Saadvreters",
+    "en": "Seed-eaters"
+   },
+   "colour": "#4a4f9a",
+   "families": [
+    {
+     "id": "wewers",
+     "name": {
+      "af": "Wewers"
+     }
+    }
+   ],
+   "picture": "wewer.svg"
+  }
+ ],
+ "birds": [
+  {
+   "id": "african-penguin",
+   "names": {
+    "af": "Brilpikkewyn",
+    "en": "African Penguin",
+    "scientific": "Spheniscus demersus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 38410,
+    "ebird": null
+   },
+   "group": "seevoels",
+   "family": "pikkewyne",
+   "size_cm": 63,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "black",
+     "white"
+    ],
+    "seen_at": [
+     "water",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders. Die mannetjie is effens groter, met ’n dikker snawel.",
+     "juvenile": "Blougrys bo en wit onder, sonder die swart band oor die bors.",
+     "status": "Endemies aan Suider-Afrika en krities bedreig. Broei heeljaar in kolonies op eilande en by enkele plekke op die vasteland, soos Simonstad en Bettysbaai.",
+     "habitat": "Koue kuswater, klipperige eilande en sandstrande.",
+     "food": "Klein skoolvisse, veral sardyne en ansjovis.",
+     "call": "Harde gebalk soos ’n donkie s’n, veral snags by die kolonie."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "pikkewyn.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "yellow-billed-duck",
+   "names": {
+    "af": "Geelbekeend",
+    "en": "Yellow-billed Duck",
+    "scientific": "Anas undulata",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 4380,
+    "ebird": null
+   },
+   "group": "watervoels",
+   "family": "eende",
+   "size_cm": 54,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "brown",
+     "grey",
+     "yellow"
+    ],
+    "seen_at": [
+     "water"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Doffer, met breër, valer veerrande en minder geel op die snawel.",
+     "status": "Algemene standvoël wat rondtrek na waar daar water is.",
+     "habitat": "Damme, vleie, stadige riviere en rioolplase.",
+     "food": "Waterplante, sade, graan en insekte.",
+     "call": "Die wyfie kwaak hard en hees; die mannetjie fluit sag."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "eend.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "egyptian-goose",
+   "names": {
+    "af": "Kolgans",
+    "en": "Egyptian Goose",
+    "scientific": "Alopochen aegyptiaca",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 3930,
+    "ebird": null
+   },
+   "group": "watervoels",
+   "family": "eende",
+   "size_cm": 68,
+   "identify": {
+    "size_step": 4,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "water",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders van buite. Die mannetjie sis hees; die wyfie snater hard.",
+     "juvenile": "Doffer, sonder die bruin kolle om die oog en op die bors.",
+     "status": "Baie algemene standvoël, ook in stede en op gholfbane.",
+     "habitat": "Enige binnelandse water met kort gras in die omtrek.",
+     "food": "Gras, jong gewasse en graan.",
+     "call": "Die wyfie se harde, vinnige gesnater, en die mannetjie se gesis."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_gans.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "south-african-shelduck",
+   "names": {
+    "af": "Kopereend",
+    "en": "South African Shelduck",
+    "scientific": "Tadorna cana",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 3950,
+    "ebird": null
+   },
+   "group": "watervoels",
+   "family": "eende",
+   "size_cm": 63,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "orange",
+     "grey",
+     "white"
+    ],
+    "seen_at": [
+     "water",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n grys kop; die wyfie s’n is grys met ’n wit gesig.",
+     "juvenile": "Doffer as die volwasse voëls.",
+     "status": "Algemeen, en feitlik beperk tot Suider-Afrika. Swerms kom bymekaar om te verveer.",
+     "habitat": "Damme, riviere en panne in die droë binneland. Broei in ou erdvarkgate.",
+     "food": "Waterplante, graan, insekte en skaaldiertjies.",
+     "call": "Die mannetjie toeter diep; die wyfie se roep is skerper."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_gans.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "hadada-ibis",
+   "names": {
+    "af": "Hadeda",
+    "en": "Hadada Ibis",
+    "scientific": "Bostrychia hagedash",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 37670,
+    "ebird": null
+   },
+   "group": "watervoels",
+   "family": "ibisse",
+   "size_cm": 82,
+   "identify": {
+    "size_step": 4,
+    "colours": [
+     "brown",
+     "green"
+    ],
+    "seen_at": [
+     "ground",
+     "air",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Doffer, met minder glans en ’n korter snawel.",
+     "status": "Baie algemene standvoël wat die afgelope eeu ver weswaarts versprei het.",
+     "habitat": "Grasperke, grasveld, vleie, plase en tuine.",
+     "food": "Erdwurms, insekte en slakke, wat hy met die lang snawel uit die grond trek.",
+     "call": "Harde “ha-ha-ha-de-da” in vlug, veral vroeg soggens en laatmiddag."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_ibis.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "southern-bald-ibis",
+   "names": {
+    "af": "Kalkoenibis",
+    "en": "Southern Bald Ibis",
+    "scientific": "Geronticus calvus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 37720,
+    "ebird": null
+   },
+   "group": "watervoels",
+   "family": "ibisse",
+   "size_cm": 77,
+   "identify": {
+    "size_step": 4,
+    "colours": [
+     "black",
+     "red",
+     "green"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Die kop is nog bedek met grys veertjies, en nie kaal en rooi nie.",
+     "status": "Endemies aan Suid-Afrika, Lesotho en eSwatini, en kwesbaar. Broei in kolonies op kranse.",
+     "habitat": "Hoogliggende grasveld wat kort of pas gebrand is.",
+     "food": "Insekte, wurms en ander klein diertjies.",
+     "call": "Hoë gekekkel soos ’n kalkoen s’n."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_ibis.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "grey-heron",
+   "names": {
+    "af": "Bloureier",
+    "en": "Grey Heron",
+    "scientific": "Ardea cinerea",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 36980,
+    "ebird": null
+   },
+   "group": "watervoels",
+   "family": "reiers",
+   "size_cm": 95,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "grey",
+     "white",
+     "black"
+    ],
+    "seen_at": [
+     "water",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Gryser, met ’n grys kroon en sonder die lang swart kopvere.",
+     "status": "Algemene standvoël. Soek gewoonlik alleen kos, maar broei in kolonies.",
+     "habitat": "Vlak water: damme, riviere, vleie, strandmere en die rotskus.",
+     "food": "Vis, paddas, krappe, insekte en klein soogdiere.",
+     "call": "Harde, hees “kraak”, veral wanneer hy opvlieg."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "reier.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "grey-crowned-crane",
+   "names": {
+    "af": "Mahem",
+    "en": "Grey Crowned Crane",
+    "scientific": "Balearica regulorum",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 27720,
+    "ebird": null
+   },
+   "group": "grondvoels",
+   "family": "kraanvoels",
+   "size_cm": 105,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "grey",
+     "white",
+     "red"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Bruiner, met ’n korter kroon en ’n bevederde gesig.",
+     "status": "Bedreig. Plaaslik algemeen, veral in KwaZulu-Natal en die Oos-Kaap.",
+     "habitat": "Vleie om in te broei, en grasveld en landerye om in te wei.",
+     "food": "Insekte, paddas, sade en graan.",
+     "call": "Harde, trompetagtige “ma-hem”, waar die naam vandaan kom."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_kraan.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "helmeted-guineafowl",
+   "names": {
+    "af": "Gewone Tarentaal",
+    "en": "Helmeted Guineafowl",
+    "scientific": "Numida meleagris",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 3050,
+    "ebird": null
+   },
+   "group": "grondvoels",
+   "family": "tarentale",
+   "size_cm": 55,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "grey",
+     "blue",
+     "white"
+    ],
+    "seen_at": [
+     "ground",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders van buite. Net die wyfie maak die helder tweenootroep.",
+     "juvenile": "Bruiner, met ’n klein helm en ’n dowwer kop.",
+     "status": "Algemene standvoël in troppe, ook op plase en in dorpe.",
+     "habitat": "Savanne, grasveld en landerye met water en slaapbome naby.",
+     "food": "Sade, uintjies, insekte en gemorste graan.",
+     "call": "Harde, ratelende alarmgeraas, en die wyfie se herhaalde tweenootroep."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "tarentaal.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "bearded-vulture",
+   "names": {
+    "af": "Baardaasvoël",
+    "en": "Bearded Vulture",
+    "scientific": "Gypaetus barbatus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 33530,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "aasvoels",
+   "size_cm": 110,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "black",
+     "orange",
+     "white"
+    ],
+    "seen_at": [
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     5,
+     6,
+     7
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Donker kop en lyf. Kry eers ná sowat ses jaar die volle kleed.",
+     "status": "Krities bedreig in Suider-Afrika: net ’n paar honderd is oor, almal in die Maloti-Drakensberg.",
+     "habitat": "Hoë berge met kranse.",
+     "food": "Bene en murg. Laat groot bene op rotse val om dit te breek.",
+     "call": "Meestal stil; soms hoë fluitnote by die nes."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_aas.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "cape-vulture",
+   "names": {
+    "af": "Kransaasvoël",
+    "en": "Cape Vulture",
+    "scientific": "Gyps coprotheres",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 33620,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "aasvoels",
+   "size_cm": 108,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "air",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Bruiner en meer gestreep, met donker in plaas van heuninggeel oë.",
+     "status": "Bedreig, en byna heeltemal tot Suider-Afrika beperk. Broei in kolonies op kranse, onder meer in die Magaliesberg en Drakensberg, met ’n klein kolonie by Potberg in die Wes-Kaap.",
+     "habitat": "Berge met kranse, en die oop veld waar hy kos soek.",
+     "food": "Aas van groot diere.",
+     "call": "Sis, kekkel en gil by ’n karkas en op die broeikranse."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "krans.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "lappet-faced-vulture",
+   "names": {
+    "af": "Swartaasvoël",
+    "en": "Lappet-faced Vulture",
+    "scientific": "Torgos tracheliotos",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 33640,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "aasvoels",
+   "size_cm": 107,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "black",
+     "white",
+     "red"
+    ],
+    "seen_at": [
+     "air",
+     "tree",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Donkerbruin, met ’n valer pienk kop en sonder die wit dye.",
+     "status": "Bedreig. Meestal in groot reservate, en gewoonlik alleen of in pare.",
+     "habitat": "Droë savanne tot aan die rand van die woestyn, met doringbome vir neste.",
+     "food": "Aas, ook vel en senings wat ander aasvoëls nie kan skeur nie; vang soms klein prooi.",
+     "call": "Gewoonlik stil."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "swart.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "white-backed-vulture",
+   "names": {
+    "af": "Witrugaasvoël",
+    "en": "White-backed Vulture",
+    "scientific": "Gyps africanus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 33560,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "aasvoels",
+   "size_cm": 94,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "air",
+     "tree",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Donkerder, met ligte strepe en sonder die wit rug.",
+     "status": "Krities bedreig, maar steeds die algemeenste aasvoël in die groot wildreservate.",
+     "habitat": "Savanne en bosveld met groot bome vir neste.",
+     "food": "Aas, veral die sagte vleis van groot diere.",
+     "call": "Sis, kras en gil by ’n karkas."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "witrug.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "martial-eagle",
+   "names": {
+    "af": "Breëkoparend",
+    "en": "Martial Eagle",
+    "scientific": "Polemaetus bellicosus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "arende",
+   "size_cm": 80,
+   "identify": {
+    "size_step": 4,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "air",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die wyfie is groter en het dikwels meer kolle op die bors.",
+     "juvenile": "Wit onder en om die kop, en grys bo.",
+     "status": "Skaars standvoël, meestal in groot reservate. Bedreig.",
+     "habitat": "Oop savanne, bosveld en halfwoestyn met groot bome.",
+     "food": "Likkewane, tarentale, hase en klein bokkies.",
+     "call": "Meestal stil. Naby die nes ’n reeks helder fluitnote."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_arend.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "crowned-eagle",
+   "names": {
+    "af": "Kroonarend",
+    "en": "Crowned Eagle",
+    "scientific": "Stephanoaetus coronatus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 35430,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "arende",
+   "size_cm": 90,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "black",
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "tree",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die wyfie is groter, met swaarder dwarsbande onder.",
+     "juvenile": "Wit kop en onderkant, met gespikkelde bene.",
+     "status": "Skaars tot plaaslik algemene standvoël. Een van Afrika se sterkste arende.",
+     "habitat": "Woud, beboste klowe en groot plantasies, ook om Durban.",
+     "food": "Ape, dassies en klein bokkies.",
+     "call": "Harde, melodieuse “kiewie-kiewie” in ’n golwende vertoonvlug hoog bo die woud."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_arend.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "african-fish-eagle",
+   "names": {
+    "af": "Visarend",
+    "en": "African Fish Eagle",
+    "scientific": "Haliaeetus vocifer",
+    "scientific_other": [
+     "Icthyophaga vocifer"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 33440,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "arende",
+   "size_cm": 68,
+   "identify": {
+    "size_step": 4,
+    "colours": [
+     "white",
+     "black",
+     "brown"
+    ],
+    "seen_at": [
+     "air",
+     "tree",
+     "water"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die wyfie is groter.",
+     "juvenile": "Bruin gestreep en gevlek, met ’n vuilwit kop en bors. Kry eers ná sowat vyf jaar die volle kleed.",
+     "status": "Algemene standvoël by groot waters, gewoonlik in pare.",
+     "habitat": "Groot riviere, mere, damme en strandmere met groot bome.",
+     "food": "Vis wat hy net onder die oppervlak gryp; ook watervoëls en aas.",
+     "call": "Helder, klinkende roep met die kop agteroor, dikwels as duet."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "visarend.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "jackal-buzzard",
+   "names": {
+    "af": "Rooiborsjakkalsvoël",
+    "en": "Jackal Buzzard",
+    "scientific": "Buteo rufofuscus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 35070,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "jakkalsvoels",
+   "size_cm": 50,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "black",
+     "white",
+     "orange"
+    ],
+    "seen_at": [
+     "air",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die wyfie is groter.",
+     "juvenile": "Bruin bo en ligter rooibruin onder, sonder die swart-en-wit borspatroon.",
+     "status": "Algemene standvoël, endemies aan Suider-Afrika.",
+     "habitat": "Berge, heuwels en die oop veld daaromheen.",
+     "food": "Muise, reptiele, voëls en aas.",
+     "call": "Harde, blaffende roep soos ’n jakkals s’n, waar die naam vandaan kom."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_jakkalsvoel.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "secretarybird",
+   "names": {
+    "af": "Sekretarisvoël",
+    "en": "Secretarybird",
+    "scientific": "Sagittarius serpentarius",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 35450,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "sekretarisvoels",
+   "size_cm": 138,
+   "identify": {
+    "size_step": 5,
+    "colours": [
+     "grey",
+     "black",
+     "red"
+    ],
+    "seen_at": [
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Die kaal gesigvel is geler, en die stert korter.",
+     "status": "Bedreig, en word minder. Gewoonlik in pare.",
+     "habitat": "Oop grasveld en savanne met kort gras.",
+     "food": "Insekte, muise, akkedisse en slange, wat hy met die pote doodskop.",
+     "call": "Gewoonlik stil; diep, krassende geluide by die nes."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_arend.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "black-chested-snake-eagle",
+   "names": {
+    "af": "Swartborsslangarend",
+    "en": "Black-chested Snake Eagle",
+    "scientific": "Circaetus pectoralis",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 33680,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "slangarende",
+   "size_cm": 67,
+   "identify": {
+    "size_step": 4,
+    "colours": [
+     "black",
+     "white"
+    ],
+    "seen_at": [
+     "air",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Donkerbruin bo en rooibruin onder, later met ’n vlekkerige bors.",
+     "status": "Taamlik algemeen, maar swerf rond.",
+     "habitat": "Oop savanne, grasveld en halfwoestyn.",
+     "food": "Slange, ook giftiges, en akkedisse. Hang dikwels stil in die lug terwyl hy soek.",
+     "call": "Meestal stil; soms ’n sagte, melodieuse fluit."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_slangarend.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "shikra",
+   "names": {
+    "af": "Gebande Sperwer",
+    "en": "Shikra",
+    "scientific": "Accipiter badius",
+    "scientific_other": [
+     "Tachyspiza badia"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "sperwers",
+   "size_cm": 29,
+   "identify": {
+    "size_step": 2,
+    "colours": [
+     "grey",
+     "orange",
+     "white"
+    ],
+    "seen_at": [
+     "tree",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het rooi oë. Die wyfie is groter, met oranje oë.",
+     "juvenile": "Bruin bo, met bruin strepe op die bors, dwarsbande op die pens en geel oë.",
+     "status": "Algemene standvoël in bosveld.",
+     "habitat": "Savanne en oop boswêreld, ook tuine met groot bome.",
+     "food": "Akkedisse, klein voëls en groot insekte.",
+     "call": "Skerp “kie-wik”, baie keer herhaal."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_sperwer.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "lanner-falcon",
+   "names": {
+    "af": "Edelvalk",
+    "en": "Lanner Falcon",
+    "scientific": "Falco biarmicus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "valke",
+   "size_cm": 43,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "grey",
+     "white",
+     "orange"
+    ],
+    "seen_at": [
+     "air",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die wyfie is heelwat groter.",
+     "juvenile": "Swaar donker strepe op die bors, en blougrys bene.",
+     "status": "Taamlik algemene standvoël. Broei op kranse, geboue en in ou kraaineste.",
+     "habitat": "Oop veld, berge en landerye.",
+     "food": "Voëls tot so groot soos duiwe, wat hy in die lug vang; ook vlermuise en insekte.",
+     "call": "Harde, raspende “kak-kak-kak” by die nes."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_valk.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "osprey",
+   "names": {
+    "af": "Visvalk",
+    "en": "Osprey",
+    "scientific": "Pandion haliaetus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 33070,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "visvalke",
+   "size_cm": 59,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "air",
+     "water",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "breeding": []
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders; die wyfie het gewoonlik ’n duideliker borsband.",
+     "juvenile": "Soos die volwasse voëls, maar met ligte veerrande op die rug.",
+     "status": "Somerbesoeker uit Europa en Asië. Enkeles bly in die winter agter.",
+     "habitat": "Groot damme, strandmere en riviermondings.",
+     "food": "Vis, waarvoor hy voete eerste in die water duik.",
+     "call": "Meestal stil hier; soms ’n reeks kort fluitnote."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_arend.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "african-marsh-harrier",
+   "names": {
+    "af": "Afrikaanse Vleivalk",
+    "en": "African Marsh Harrier",
+    "scientific": "Circus ranivorus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "vleivalke",
+   "size_cm": 47,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "brown"
+    ],
+    "seen_at": [
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die wyfie is groter.",
+     "juvenile": "Donkerbruin, dikwels met ’n ligte band oor die bors.",
+     "status": "Skaars, en neem af namate vleilande verdwyn.",
+     "habitat": "Rietvleie en die grasveld en landerye daaromheen.",
+     "food": "Muise, veral vleirotte, en ook voëls en paddas.",
+     "call": "Meestal stil; ’n hoë miaau tydens die paarvlug."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_vleivalk.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "yellow-billed-kite",
+   "names": {
+    "af": "Geelbekwou",
+    "en": "Yellow-billed Kite",
+    "scientific": "Milvus aegyptius",
+    "scientific_other": [
+     "Milvus parasitus",
+     "Milvus migrans parasitus"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "roofvoels",
+   "family": "woue",
+   "size_cm": 55,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "brown",
+     "yellow"
+    ],
+    "seen_at": [
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Die snawel is swart in plaas van geel, met ligte strepe op die bors.",
+     "status": "Algemene broeivoël van Augustus tot Maart. Bring die winter verder noord in Afrika deur.",
+     "habitat": "Byna oral behalwe in die droogste dele; dikwels langs paaie.",
+     "food": "Insekte, klein diertjies, aas en afval, wat hy dikwels in vlug eet.",
+     "call": "Hoë, bewende fluit wat aan die einde sak."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "g_wou.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "fiery-necked-nightjar",
+   "names": {
+    "af": "Afrikaanse Naguil",
+    "en": "Fiery-necked Nightjar",
+    "scientific": "Caprimulgus pectoralis",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 24040,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "naguile",
+   "size_cm": 24,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "grey"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie se wit vlerk- en stertkolle is groter en witter as die wyfie s’n.",
+     "juvenile": "Valer as die volwasse voëls.",
+     "status": "Algemene standvoël.",
+     "habitat": "Boswêreld, savanne en plantasies met baie blare op die grond.",
+     "food": "Motte, kewers en ander vlieënde insekte.",
+     "call": "Helder, bewende fluit wat in Engels as “Good Lord, deliver us” bekend is. Roep veral op maanligaande."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "n_afrikaanse.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "freckled-nightjar",
+   "names": {
+    "af": "Donkernaguil",
+    "en": "Freckled Nightjar",
+    "scientific": "Caprimulgus tristigma",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 24130,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "naguile",
+   "size_cm": 28,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "grey",
+     "black"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het wit stertpunte; die wyfie nie.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Taamlik algemene standvoël waar daar groot rotse is.",
+     "habitat": "Klipkoppies en granietkoepels, waar sy kleur met die rots saamsmelt. Sit ook op plat dakke.",
+     "food": "Vlieënde insekte.",
+     "call": "Dubbele, blaffende “kau-kau”, soos ’n hondjie in die verte."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "n_donker.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "european-nightjar",
+   "names": {
+    "af": "Europese Naguil",
+    "en": "European Nightjar",
+    "scientific": "Caprimulgus europaeus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 23890,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "naguile",
+   "size_cm": 27,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "grey",
+     "brown"
+    ],
+    "seen_at": [
+     "ground",
+     "tree",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "breeding": []
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het wit kolle op die vlerke en stertpunte; die wyfie nie.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Somerbesoeker uit Europa en Asië.",
+     "habitat": "Oop bosveld, plantasies en bosrande. Slaap bedags plat en oorlangs op ’n tak.",
+     "food": "Motte, kewers en ander insekte wat hy in vlug vang.",
+     "call": "Byna altyd stil terwyl hy hier is."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "n_europese.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "square-tailed-nightjar",
+   "names": {
+    "af": "Laeveldnaguil",
+    "en": "Square-tailed Nightjar",
+    "scientific": "Caprimulgus fossii",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 24200,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "naguile",
+   "size_cm": 24,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "grey"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie se buitenste stertvere en vlerkband is wit; die wyfie s’n is geelbruin.",
+     "juvenile": "Soos die wyfie, maar valer.",
+     "status": "Algemene standvoël in die laagliggende dele.",
+     "habitat": "Oop, sanderige savanne en kusgrasveld, dikwels naby water.",
+     "food": "Vlieënde insekte.",
+     "call": "Lang, aanhoudende gepruttel wat van toon verander, soos ’n enjin wat ratte wissel."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "n_laeveld.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "rufous-cheeked-nightjar",
+   "names": {
+    "af": "Rooiwangnaguil",
+    "en": "Rufous-cheeked Nightjar",
+    "scientific": "Caprimulgus rufigena",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "naguile",
+   "size_cm": 24,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "grey"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het wit kolle op die vlerke en stert; die wyfie s’n is okergeel.",
+     "juvenile": "Soos die wyfie, maar valer.",
+     "status": "Broeivoël in die somer. Trek in die winter na tropiese Afrika.",
+     "habitat": "Droë, oop savanne en halfwoestyn.",
+     "food": "Vlieënde insekte.",
+     "call": "Lang, egalige gepruttel op een toon, dikwels met ’n borrelende begin."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "n_rooiwang.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "pennant-winged-nightjar",
+   "names": {
+    "af": "Wimpelvlerknaguil",
+    "en": "Pennant-winged Nightjar",
+    "scientific": "Caprimulgus vexillarius",
+    "scientific_other": [
+     "Macrodipteryx vexillarius",
+     "Semeiophorus vexillarius"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "naguile",
+   "size_cm": 27,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "grey"
+    ],
+    "seen_at": [
+     "ground",
+     "air"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die broeiende mannetjie het baie lang, wit wimpels aan die vlerke. Die wyfie het geen wimpels nie, en geen wit op die vlerke of stert nie.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Broeivoël in die somer; skaars in Suid-Afrika.",
+     "habitat": "Oop boswêreld, dikwels op klipperige hange.",
+     "food": "Vlieënde insekte.",
+     "call": "Hoë, insekagtige getjirp."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "n_wimpel.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "african-wood-owl",
+   "names": {
+    "af": "Bosuil",
+    "en": "African Wood Owl",
+    "scientific": "Strix woodfordii",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 22440,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "uile",
+   "size_cm": 33,
+   "identify": {
+    "size_step": 2,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die wyfie is groter.",
+     "juvenile": "Ligter, met fyn dwarsstrepe.",
+     "status": "Algemene standvoël in die regte habitat, maar bedags moeilik om te sien.",
+     "habitat": "Woude, rivierbos en digte plantasies.",
+     "food": "Insekte, muise, klein voëls en paddas.",
+     "call": "Vinnige, ritmiese reeks “hoe”-note, dikwels as duet."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_uil.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "spotted-eagle-owl",
+   "names": {
+    "af": "Gevlekte Ooruil",
+    "en": "Spotted Eagle-Owl",
+    "scientific": "Bubo africanus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 22090,
+    "ebird": null
+   },
+   "group": "uile-en-naguile",
+   "family": "uile",
+   "size_cm": 46,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "grey",
+     "brown"
+    ],
+    "seen_at": [
+     "tree",
+     "wire",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die wyfie is effens groter.",
+     "juvenile": "Donsig, met kort oorpluime.",
+     "status": "Die algemeenste groot uil in Suider-Afrika, ook in dorpe.",
+     "habitat": "Byna oral: klipkoppies, savanne, plase en tuine.",
+     "food": "Insekte, muise, voëls en reptiele, meestal snags.",
+     "call": "Die mannetjie roep “hoe-hoo” en die wyfie antwoord met drie note, “hoe-hoo-hoo”."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "uil.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "speckled-pigeon",
+   "names": {
+    "af": "Kransduif",
+    "en": "Speckled Pigeon",
+    "scientific": "Columba guinea",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 24350,
+    "ebird": null
+   },
+   "group": "duiwe-en-papegaaie",
+   "family": "duiwe",
+   "size_cm": 33,
+   "identify": {
+    "size_step": 2,
+    "colours": [
+     "grey",
+     "brown",
+     "red"
+    ],
+    "seen_at": [
+     "ground",
+     "wire",
+     "feeder"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Bruiner, met grys in plaas van rooi vel om die oog.",
+     "status": "Baie algemene standvoël, ook in stede.",
+     "habitat": "Kranse en hoë geboue, en landerye waar hy kos soek.",
+     "food": "Sade, graan en grondboontjies.",
+     "call": "Lang reeks diep “hoe”-note wat eers harder en dan sagter word."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_duif.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "tambourine-dove",
+   "names": {
+    "af": "Witborsduifie",
+    "en": "Tambourine Dove",
+    "scientific": "Turtur tympanistria",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 25190,
+    "ebird": null
+   },
+   "group": "duiwe-en-papegaaie",
+   "family": "duiwe",
+   "size_cm": 22,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "white"
+    ],
+    "seen_at": [
+     "ground",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie se gesig en onderkant is spierwit; die wyfie s’n is gryser.",
+     "juvenile": "Bruiner, met fyn dwarsstrepies.",
+     "status": "Algemene maar skaam standvoël. Vlieg laag en vinnig tussen die bome deur.",
+     "habitat": "Woud, kusbos en digte plantasies.",
+     "food": "Sade en afgevalle vrugte op die grond.",
+     "call": "Lang reeks sagte “doe”-note wat geleidelik vinniger word."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_duif.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "rose-ringed-parakeet",
+   "names": {
+    "af": "Ringnekparkiet",
+    "en": "Rose-ringed Parakeet",
+    "scientific": "Psittacula krameri",
+    "scientific_other": [
+     "Alexandrinus krameri"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": null,
+    "ebird": null
+   },
+   "group": "duiwe-en-papegaaie",
+   "family": "papegaaie",
+   "size_cm": 40,
+   "identify": {
+    "size_step": 3,
+    "colours": [
+     "green",
+     "red"
+    ],
+    "seen_at": [
+     "tree",
+     "air",
+     "feeder"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n swart-en-pienk ring om die nek; by die wyfie ontbreek dit of is dit dofgroen.",
+     "juvenile": "Soos die wyfie, met ’n korter stert en ’n ligter snawel.",
+     "status": "Ingevoer. Ontsnapte hokvoëls het wilde bevolkings gevorm, veral om Johannesburg, Pretoria en Durban.",
+     "habitat": "Parke en tuine in stede, met groot bome om in te broei.",
+     "food": "Vrugte, neute, sade en blomme. Kom graag na voerplekke.",
+     "call": "Harde, skril “kie-ak”, dikwels in vlug."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "parkiet.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft"
+   }
+  },
+  {
+   "id": "lilac-breasted-roller",
+   "names": {
+    "af": "Gewone Troupant",
+    "en": "Lilac-breasted Roller",
+    "scientific": "Coracias caudatus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 10320,
+    "ebird": null
+   },
+   "group": "visvangers",
+   "family": "troupante",
+   "size_cm": 36,
+   "identify": {
+    "size_step": 2,
+    "colours": [
+     "blue",
+     "green",
+     "brown"
+    ],
+    "seen_at": [
+     "wire",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Doffer, met ’n bruiner bors en sonder die lang buitenste stertvere.",
+     "status": "Algemene standvoël wat oop en bloot op kaal takke en drade sit.",
+     "habitat": "Oop savanne en bosveld.",
+     "food": "Groot insekte, akkedisse en ander klein diertjies, wat hy van ’n uitkykpunt af op die grond vang.",
+     "call": "Harde, krassende geraas, veral tydens die tuimelende vertoonvlug."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "troupant.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "malachite-kingfisher",
+   "names": {
+    "af": "Kuifkopvisvanger",
+    "en": "Malachite Kingfisher",
+    "scientific": "Corythornis cristatus",
+    "scientific_other": [
+     "Alcedo cristata"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 10720,
+    "ebird": null
+   },
+   "group": "visvangers",
+   "family": "visvangers",
+   "size_cm": 14,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "blue",
+     "orange",
+     "red"
+    ],
+    "seen_at": [
+     "water",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Swart snawel en ’n doffer, donkerder rug.",
+     "status": "Algemene standvoël by water.",
+     "habitat": "Riete en lae takke langs damme, strome en vleie.",
+     "food": "Klein vissies, paddavissies en waterinsekte.",
+     "call": "Kort, skerp “tsiep” in vlug."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "visvanger.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "barn-swallow",
+   "names": {
+    "af": "Europese Swael",
+    "en": "Barn Swallow",
+    "scientific": "Hirundo rustica",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 70780,
+    "ebird": null
+   },
+   "group": "swaels",
+   "family": "swaels",
+   "size_cm": 18,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "blue",
+     "white",
+     "red"
+    ],
+    "seen_at": [
+     "air",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "breeding": []
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die mannetjie het langer buitenste stertvere.",
+     "juvenile": "Doffer, met ’n kort stert en ’n valer gesig.",
+     "status": "Baie algemene somerbesoeker uit Europa en Asië. Slaap in reusagtige swerms in rietbeddings.",
+     "habitat": "Oral waar dit oop is, veral oor grasveld, landerye en water.",
+     "food": "Vlieënde insekte.",
+     "call": "Sagte “wiet-wiet” en ’n vinnige gekwetter."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "swael.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "black-throated-wattle-eye",
+   "names": {
+    "af": "Beloogbosbontrokkie",
+    "en": "Black-throated Wattle-eye",
+    "scientific": "Platysteira peltata",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 61980,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "bosbontrokkies",
+   "size_cm": 13,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "black",
+     "white",
+     "red"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n wit keel en ’n smal swart borsband; by die wyfie is die keel en bors swart. Albei het ’n rooi vleisie bo die oog.",
+     "juvenile": "Bruiner bo, met ’n vaal keel en bors.",
+     "status": "Plaaslike standvoël; skaars in Suid-Afrika.",
+     "habitat": "Kus- en rivierbos en mangroves.",
+     "food": "Klein insekte.",
+     "call": "Skerp, herhaalde fluit- en krasnote."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "narina-trogon",
+   "names": {
+    "af": "Bosloerie",
+    "en": "Narina Trogon",
+    "scientific": "Apaloderma narina",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 9910,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "bosloeries",
+   "size_cm": 32,
+   "identify": {
+    "size_step": 2,
+    "colours": [
+     "green",
+     "red"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n groen kop en bors en ’n helderrooi pens. Die wyfie se gesig en bors is bruin.",
+     "juvenile": "Soos die wyfie, met ligte kolletjies op die vlerke.",
+     "status": "Plaaslik algemene standvoël wat stil sit en maklik misgekyk word.",
+     "habitat": "Woud en digte rivierbos.",
+     "food": "Groot insekte, veral ruspes; soms klein akkedisse.",
+     "call": "Diep, hees “hoe-hoet”, oor en oor, wat stadig harder word."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "african-broadbill",
+   "names": {
+    "af": "Breëbek",
+    "en": "African Broadbill",
+    "scientific": "Smithornis capensis",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 39990,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "breebekke",
+   "size_cm": 13,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "brown",
+     "white",
+     "black"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n swart kruin; die wyfie s’n is bruingrys en gestreep.",
+     "juvenile": "Soos die wyfie, maar doffer.",
+     "status": "Skaars standvoël wat maklik misgekyk word, want hy sit lank stil.",
+     "habitat": "Kuswoud, sandwoud en digte rivierbos.",
+     "food": "Insekte wat hy van ’n lae sitplek af vang.",
+     "call": "Vreemde, snorrende geluid wat hy met die vlerke maak terwyl hy in ’n klein kringetjie om sy tak vlieg."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "square-tailed-drongo",
+   "names": {
+    "af": "Kleinbyvanger",
+    "en": "Square-tailed Drongo",
+    "scientific": "Dicrurus ludwigii",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 59910,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "byvangers",
+   "size_cm": 19,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "black"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Amper eenders; die wyfie is minder blink.",
+     "juvenile": "Doffer, met grys spikkels.",
+     "status": "Algemene, raserige standvoël.",
+     "habitat": "Kuswoud, rivierbos en woudrande.",
+     "food": "Insekte wat hy in vlug vang; soms nektar.",
+     "call": "Harde, haastige gekekkel en skerp note."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "african-hoopoe",
+   "names": {
+    "af": "Hoephoep",
+    "en": "African Hoopoe",
+    "scientific": "Upupa africana",
+    "scientific_other": [
+     "Upupa epops africana"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 9820,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "hoephoepe",
+   "size_cm": 26,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "orange",
+     "black",
+     "white"
+    ],
+    "seen_at": [
+     "ground",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie is dieper rooibruin, met meer wit in die vlerk; die wyfie is doffer.",
+     "juvenile": "Doffer, met ’n korter snawel.",
+     "status": "Algemene standvoël wat plaaslik rondswerf.",
+     "habitat": "Oop bosveld, parke en tuine met kort gras.",
+     "food": "Insekte en larwes wat hy met die lang snawel uit die grond trek.",
+     "call": "Sagte, hol “hoep-hoep”, telkens herhaal. Die naam kom van die roep."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "hoephoep.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "white-eared-barbet",
+   "names": {
+    "af": "Witoorhoutkapper",
+    "en": "White-eared Barbet",
+    "scientific": "Stactolaema leucotis",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 7810,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "houtkappers",
+   "size_cm": 18,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "white",
+     "black"
+    ],
+    "seen_at": [
+     "tree",
+     "feeder"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Soos die volwasse voëls, met ’n ligter snawel.",
+     "status": "Algemene standvoël in groepies wat saam in boomgate slaap en broei.",
+     "habitat": "Kuswoud, rivierbos en tuine met groot bome.",
+     "food": "Vrugte, veral wildevye, en ook insekte.",
+     "call": "Harde, trillende gekwetter, dikwels die hele groep saam."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "grey-penduline-tit",
+   "names": {
+    "af": "Gryskapokvoël",
+    "en": "Grey Penduline Tit",
+    "scientific": "Anthoscopus caroli",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 69720,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "kapokvoels",
+   "size_cm": 8,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "grey",
+     "yellow"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Soos die volwasse voëls.",
+     "status": "Algemene standvoël in klein groepies. Een van ons kleinste voëls; bou ’n viltagtige nes met ’n vals ingang.",
+     "habitat": "Savanne en boswêreld.",
+     "food": "Klein insekte en larwes.",
+     "call": "Dun, raspende “tsjik-tsjik-zie”."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "rudds-apalis",
+   "names": {
+    "af": "Ruddse Kleinjantjie",
+    "en": "Rudd's Apalis",
+    "scientific": "Apalis ruddi",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 73660,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "kleinjantjies",
+   "size_cm": 11,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "grey",
+     "green",
+     "black"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Amper eenders; die wyfie se swart borsband is smaller.",
+     "juvenile": "Valer, met ’n dowwe of geen borsband.",
+     "status": "Algemene standvoël in ’n klein gebied in die noorde van KwaZulu-Natal en die suide van Mosambiek.",
+     "habitat": "Sandwoud en digte, droë doringruigtes.",
+     "food": "Klein insekte en hulle larwes.",
+     "call": "Vinnige, droë getik, dikwels as duet."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "sentinel-rock-thrush",
+   "names": {
+    "af": "Langtoonkliplyster",
+    "en": "Sentinel Rock Thrush",
+    "scientific": "Monticola explorator",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 62510,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "kliplysters",
+   "size_cm": 17,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "grey",
+     "blue",
+     "orange"
+    ],
+    "seen_at": [
+     "ground",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n blougrys kop, bors en rug en ’n oranje pens. Die wyfie is bruin, met ’n gevlekte bors.",
+     "juvenile": "Gespikkel met ligte kolle.",
+     "status": "Endemies aan Suid-Afrika, Lesotho en eSwatini. Trek in die winter dikwels laer af.",
+     "habitat": "Hoë, klipperige bergveld met kort gras.",
+     "food": "Insekte, en soms sade en vrugte.",
+     "call": "Helder, fluitende sang van ’n rots of paal af."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "black-crowned-tchagra",
+   "names": {
+    "af": "Swartkroontjagra",
+    "en": "Black-crowned Tchagra",
+    "scientific": "Tchagra senegalus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 61260,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "laksmanne",
+   "size_cm": 22,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "brown",
+     "black",
+     "white"
+    ],
+    "seen_at": [
+     "ground",
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Doffer, met bruin in die swart kruin en ’n ligter snawel.",
+     "status": "Algemene standvoël wat meestal in ruigtes skuil.",
+     "habitat": "Digte struike in savanne en bosveld.",
+     "food": "Insekte en klein reptiele en paddas, meestal op die grond.",
+     "call": "Stadige, dalende fluitwysie, soos iemand wat ingedagte fluit."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "eastern-nicator",
+   "names": {
+    "af": "Geelvleknikator",
+    "en": "Eastern Nicator",
+    "scientific": "Nicator gularis",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 72310,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "nikators",
+   "size_cm": 22,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "green",
+     "yellow",
+     "grey"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders, maar die mannetjie is groter.",
+     "juvenile": "Doffer as die volwasse voëls.",
+     "status": "Taamlik algemene standvoël, maar baie skaam.",
+     "habitat": "Digte kuswoud, rivierbos en ruigtes.",
+     "food": "Insekte soos krieke, kewers en ruspes.",
+     "call": "Harde, borrelende reeks fluitnote uit digte bos. Word meer gehoor as gesien."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "willow-warbler",
+   "names": {
+    "af": "Hofsanger",
+    "en": "Willow Warbler",
+    "scientific": "Phylloscopus trochilus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 76560,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "sangers",
+   "size_cm": 12,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "green",
+     "yellow",
+     "brown"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "breeding": []
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Geler onder as die volwasse voëls.",
+     "status": "Baie algemene somerbesoeker uit Europa en Asië.",
+     "habitat": "Byna enige plek met bome: savanne, rivierbos en tuine.",
+     "food": "Klein insekte wat hy tussen die blare soek.",
+     "call": "Sagte, vraende “hoe-iet”, en soms ’n sagte, dalende wysie."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "mountain-wheatear",
+   "names": {
+    "af": "Bergwagter",
+    "en": "Mountain Wheatear",
+    "scientific": "Myrmecocichla monticola",
+    "scientific_other": [
+     "Oenanthe monticola"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 66570,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "skaapwagters",
+   "size_cm": 19,
+   "identify": {
+    "size_step": 1,
+    "colours": [
+     "black",
+     "grey",
+     "white"
+    ],
+    "seen_at": [
+     "ground",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie is swart of grys, met ’n wit skouerkol en kruis. Die wyfie is swartbruin, met wit net op die kruis en stertkante.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Algemene standvoël, feitlik beperk tot Suider-Afrika.",
+     "habitat": "Klipkoppies, berghange en plaaswerwe.",
+     "food": "Insekte, en krummels by huise.",
+     "call": "Helder, vloeiende sang, dikwels al voor dagbreek."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "familiar-chat",
+   "names": {
+    "af": "Gewone Spekvreter",
+    "en": "Familiar Chat",
+    "scientific": "Oenanthe familiaris",
+    "scientific_other": [
+     "Cercomela familiaris"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 66780,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "spekvreters",
+   "size_cm": 15,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "brown",
+     "orange"
+    ],
+    "seen_at": [
+     "ground",
+     "wire"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Gespikkel met ligte kolletjies.",
+     "status": "Algemene standvoël wat mak word by huise en kampplekke.",
+     "habitat": "Klipperige hange, dongas en plaaswerwe.",
+     "food": "Insekte, vrugte en krummels.",
+     "call": "Sagte “tsjak-tsjak”, terwyl hy met die vlerke flik."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "red-faced-cisticola",
+   "names": {
+    "af": "Rooiwangtinktinkie",
+    "en": "Red-faced Cisticola",
+    "scientific": "Cisticola erythrops",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 72720,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "tinktinkies",
+   "size_cm": 13,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "brown",
+     "grey"
+    ],
+    "seen_at": [
+     "tree",
+     "water"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     3,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Soos die volwasse voëls, maar doffer.",
+     "status": "Algemene standvoël wat maklik gehoor maar moeilik gesien word.",
+     "habitat": "Ruigtes, riete en lang gras langs strome.",
+     "food": "Insekte.",
+     "call": "Harde, deurdringende reeks fluitnote wat al sterker word, dikwels as duet."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "ashy-flycatcher",
+   "names": {
+    "af": "Blougrysvlieëvanger",
+    "en": "Ashy Flycatcher",
+    "scientific": "Fraseria caerulescens",
+    "scientific_other": [
+     "Muscicapa caerulescens"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 64720,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "vlieevangers",
+   "size_cm": 14,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "grey",
+     "blue",
+     "white"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Bruiner, met ligte kolle.",
+     "status": "Algemene standvoël.",
+     "habitat": "Woudrande, rivierbos en digte boswêreld.",
+     "food": "Insekte wat hy in vlug of van blare af vang.",
+     "call": "Skerp, dalende reeks hoë note."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "blue-mantled-crested-flycatcher",
+   "names": {
+    "af": "Bloukuifvlieëvanger",
+    "en": "Blue-mantled Crested Flycatcher",
+    "scientific": "Trochocercus cyanomelas",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 60230,
+    "ebird": null
+   },
+   "group": "insekvreters",
+   "family": "vlieevangers",
+   "size_cm": 17,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "black",
+     "white",
+     "blue"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n blink swart kop, kuif en bors. Die wyfie is gryser, met ’n gespikkelde keel.",
+     "juvenile": "Soos die wyfie, maar doffer.",
+     "status": "Algemene standvoël in die regte habitat.",
+     "habitat": "Digte, skaduryke woud en kusbos.",
+     "food": "Klein insekte.",
+     "call": "Krassende “zwiet-zwiet” en ’n vinnige reeks fluitnote."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "neergaards-sunbird",
+   "names": {
+    "af": "Bloukruissuikerbekkie",
+    "en": "Neergaard's Sunbird",
+    "scientific": "Cinnyris neergaardi",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 82550,
+    "ebird": null
+   },
+   "group": "nektarvreters",
+   "family": "suikerbekkies",
+   "size_cm": 11,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "green",
+     "red",
+     "blue"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie is metaalgroen met ’n blou kruis, ’n rooi borsband en ’n swart pens. Die wyfie is grysbruin.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Skaars standvoël in ’n klein gebied: die noorde van KwaZulu-Natal en die suide van Mosambiek.",
+     "habitat": "Sandwoud en droë kusbos.",
+     "food": "Nektar, spinnekoppe en klein insekte.",
+     "call": "Dun, hoë note en ’n vinnige, hoë getjirp."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_suiker.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "southern-double-collared-sunbird",
+   "names": {
+    "af": "Klein-rooibandsuikerbekkie",
+    "en": "Southern Double-collared Sunbird",
+    "scientific": "Cinnyris chalybeus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 82480,
+    "ebird": null
+   },
+   "group": "nektarvreters",
+   "family": "suikerbekkies",
+   "size_cm": 12,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "green",
+     "red",
+     "blue"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie het ’n metaalgroen kop en ’n smal rooi borsband met ’n blou rand. Die wyfie is vaalgrys.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Algemene standvoël, feitlik beperk tot Suid-Afrika.",
+     "habitat": "Fynbos, struikveld, woudrande en tuine.",
+     "food": "Nektar, insekte en spinnekoppe.",
+     "call": "Vinnige, hoë getjirp en ’n skerp “tsjie-tsjie”."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "suikerbekkie.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "purple-banded-sunbird",
+   "names": {
+    "af": "Purperbandsuikerbekkie",
+    "en": "Purple-banded Sunbird",
+    "scientific": "Cinnyris bifasciatus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 82760,
+    "ebird": null
+   },
+   "group": "nektarvreters",
+   "family": "suikerbekkies",
+   "size_cm": 11,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "green",
+     "blue",
+     "black"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die mannetjie is metaalgroen met ’n smal pers borsband en ’n swart pens. Die wyfie is grysbruin, met fyn strepe op die bors.",
+     "juvenile": "Soos die wyfie, met ’n donkerder keel.",
+     "status": "Algemeen in die noordooste; swerf plaaslik rond agter blomme aan.",
+     "habitat": "Savanne, kusbos en rivierbos.",
+     "food": "Nektar, spinnekoppe en klein insekte.",
+     "call": "Vinnige, hoë trilling wat aan die einde sak."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_suiker.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "village-weaver",
+   "names": {
+    "af": "Bontrugwewer",
+    "en": "Village Weaver",
+    "scientific": "Ploceus cucullatus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 84800,
+    "ebird": null
+   },
+   "group": "saadvreters",
+   "family": "wewers",
+   "size_cm": 16,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "yellow",
+     "black"
+    ],
+    "seen_at": [
+     "tree",
+     "feeder",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die broeiende mannetjie het ’n swart gesig en ’n geel-en-swart gevlekte rug. Die wyfie is geelgroen met ’n vaal rug.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Algemene standvoël in groot, raserige kolonies.",
+     "habitat": "Bome naby water, ook op plase en in dorpe.",
+     "food": "Sade en insekte.",
+     "call": "Aanhoudende gekwetter in die kolonie."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "w_bontrug.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "dark-backed-weaver",
+   "names": {
+    "af": "Bosmusikant",
+    "en": "Dark-backed Weaver",
+    "scientific": "Ploceus bicolor",
+    "scientific_other": [
+     "Symplectes bicolor"
+    ]
+   },
+   "external_ids": {
+    "my_list_export": 85020,
+    "ebird": null
+   },
+   "group": "saadvreters",
+   "family": "wewers",
+   "size_cm": 15,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "yellow",
+     "black",
+     "brown"
+    ],
+    "seen_at": [
+     "tree"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Eenders.",
+     "juvenile": "Doffer, met ’n ligter snawel.",
+     "status": "Algemene standvoël in woude, in pare of tussen ander voëls.",
+     "habitat": "Woud, kusbos en rivierbos.",
+     "food": "Meestal insekte, wat hy op takke en tussen blare soek; ook vrugte en nektar.",
+     "call": "Musikale duet van helder note, gemeng met krake soos ’n hek wat olie kort."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "outline_sang.svg",
+    "picture_is_outline": true,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "lesser-masked-weaver",
+   "names": {
+    "af": "Kleingeelvink",
+    "en": "Lesser Masked Weaver",
+    "scientific": "Ploceus intermedius",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 84550,
+    "ebird": null
+   },
+   "group": "saadvreters",
+   "family": "wewers",
+   "size_cm": 13,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "yellow",
+     "black",
+     "green"
+    ],
+    "seen_at": [
+     "tree",
+     "feeder"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die broeiende mannetjie se swart masker strek oor die kruin, met ’n bleek oog en blougrys pote. Die wyfie is geel, sonder masker.",
+     "juvenile": "Soos die wyfie, maar met ’n bruin oog.",
+     "status": "Plaaslik algemene standvoël.",
+     "habitat": "Bosveld naby water, met bome of riete vir neste.",
+     "food": "Insekte, sade en nektar.",
+     "call": "Borrelende gekwetter, baie soos ander wewers s’n."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "w_klein.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  },
+  {
+   "id": "southern-masked-weaver",
+   "names": {
+    "af": "Swartkeelgeelvink",
+    "en": "Southern Masked Weaver",
+    "scientific": "Ploceus velatus",
+    "scientific_other": []
+   },
+   "external_ids": {
+    "my_list_export": 84760,
+    "ebird": null
+   },
+   "group": "saadvreters",
+   "family": "wewers",
+   "size_cm": 13,
+   "identify": {
+    "size_step": 0,
+    "colours": [
+     "yellow",
+     "black",
+     "green"
+    ],
+    "seen_at": [
+     "tree",
+     "feeder",
+     "ground"
+    ]
+   },
+   "months": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "breeding": [
+     1,
+     2,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "text": {
+    "af": {
+     "sexes": "Die broeiende mannetjie is geel met ’n swart gesig en ’n rooi oog. Die wyfie, en die mannetjie in die winter, is vaal geelgroen.",
+     "juvenile": "Soos die wyfie.",
+     "status": "Baie algemene standvoël, ook in tuine.",
+     "habitat": "Savanne, grasveld, riete en tuine, dikwels naby water.",
+     "food": "Sade, insekte, nektar en krummels.",
+     "call": "Lang, borrelende gekwetter by die neste."
+    },
+    "en": {
+     "sexes": null,
+     "juvenile": null,
+     "status": null,
+     "habitat": null,
+     "food": null,
+     "call": null
+    }
+   },
+   "media": {
+    "picture": "w_swartkeel.svg",
+    "picture_is_outline": false,
+    "call_audio": null
+   },
+   "sources": {
+    "default": "claude-draft",
+    "external_ids.my_list_export": "my-lists"
+   }
+  }
+ ]
+}

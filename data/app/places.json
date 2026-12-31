@@ -1,0 +1,206 @@
+[
+ {
+  "name": "Kaapstad",
+  "lon": 18.42,
+  "lat": -33.93,
+  "major": true
+ },
+ {
+  "name": "Gqeberha",
+  "lon": 25.6,
+  "lat": -33.96,
+  "major": true
+ },
+ {
+  "name": "Oos-Londen",
+  "lon": 27.9,
+  "lat": -33.0,
+  "major": false
+ },
+ {
+  "name": "Durban",
+  "lon": 31.02,
+  "lat": -29.86,
+  "major": true
+ },
+ {
+  "name": "Bloemfontein",
+  "lon": 26.21,
+  "lat": -29.12,
+  "major": true
+ },
+ {
+  "name": "Kimberley",
+  "lon": 24.76,
+  "lat": -28.74,
+  "major": false
+ },
+ {
+  "name": "Upington",
+  "lon": 21.24,
+  "lat": -28.45,
+  "major": false
+ },
+ {
+  "name": "Johannesburg",
+  "lon": 28.05,
+  "lat": -26.2,
+  "major": true
+ },
+ {
+  "name": "Polokwane",
+  "lon": 29.45,
+  "lat": -23.9,
+  "major": false
+ },
+ {
+  "name": "Mbombela",
+  "lon": 30.97,
+  "lat": -25.47,
+  "major": false
+ },
+ {
+  "name": "Skukuza",
+  "lon": 31.59,
+  "lat": -24.99,
+  "major": false
+ },
+ {
+  "name": "Springbok",
+  "lon": 17.88,
+  "lat": -29.67,
+  "major": false
+ },
+ {
+  "name": "George",
+  "lon": 22.46,
+  "lat": -33.96,
+  "major": false
+ },
+ {
+  "name": "Beaufort-Wes",
+  "lon": 22.58,
+  "lat": -32.35,
+  "major": false
+ },
+ {
+  "name": "Maputo",
+  "lon": 32.57,
+  "lat": -25.97,
+  "major": true
+ },
+ {
+  "name": "Beira",
+  "lon": 34.84,
+  "lat": -19.84,
+  "major": false
+ },
+ {
+  "name": "Harare",
+  "lon": 31.05,
+  "lat": -17.83,
+  "major": true
+ },
+ {
+  "name": "Bulawayo",
+  "lon": 28.58,
+  "lat": -20.15,
+  "major": false
+ },
+ {
+  "name": "Victoriawaterval",
+  "lon": 25.83,
+  "lat": -17.93,
+  "major": false
+ },
+ {
+  "name": "Gaborone",
+  "lon": 25.91,
+  "lat": -24.65,
+  "major": true
+ },
+ {
+  "name": "Maun",
+  "lon": 23.42,
+  "lat": -19.98,
+  "major": false
+ },
+ {
+  "name": "Francistown",
+  "lon": 27.51,
+  "lat": -21.17,
+  "major": false
+ },
+ {
+  "name": "Windhoek",
+  "lon": 17.08,
+  "lat": -22.56,
+  "major": true
+ },
+ {
+  "name": "Walvisbaai",
+  "lon": 14.5,
+  "lat": -22.96,
+  "major": false
+ },
+ {
+  "name": "Lüderitz",
+  "lon": 15.16,
+  "lat": -26.65,
+  "major": false
+ },
+ {
+  "name": "Keetmanshoop",
+  "lon": 18.13,
+  "lat": -26.58,
+  "major": false
+ },
+ {
+  "name": "Okaukuejo",
+  "lon": 15.92,
+  "lat": -19.18,
+  "major": false
+ },
+ {
+  "name": "Maseru",
+  "lon": 27.48,
+  "lat": -29.31,
+  "major": false
+ },
+ {
+  "name": "Mbabane",
+  "lon": 31.13,
+  "lat": -26.32,
+  "major": false
+ },
+ {
+  "name": "Richardsbaai",
+  "lon": 32.04,
+  "lat": -28.78,
+  "major": false
+ },
+ {
+  "name": "Rundu",
+  "lon": 19.77,
+  "lat": -17.92,
+  "major": false
+ },
+ {
+  "name": "Inhambane",
+  "lon": 35.38,
+  "lat": -23.87,
+  "major": false
+ },
+ {
+  "name": "Ghanzi",
+  "lon": 21.7,
+  "lat": -21.7,
+  "major": false
+ },
+ {
+  "name": "Tsabong",
+  "lon": 22.4,
+  "lat": -26.05,
+  "major": false
+ }
+]

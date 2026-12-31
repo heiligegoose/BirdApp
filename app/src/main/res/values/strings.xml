@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voëlgids</string>
+
+    <!-- tabs -->
+    <string name="tab_home">Tuis</string>
+    <string name="tab_groups">Groepe</string>
+    <string name="tab_identify">Identifiseer</string>
+    <string name="tab_trips">Reise</string>
+    <string name="tab_life">Lewenslys</string>
+
+    <!-- everywhere -->
+    <string name="back">Terug</string>
+    <string name="search">Soek</string>
+    <string name="clear">Maak leeg</string>
+    <string name="undo">Herroep</string>
+    <string name="remove">Verwyder</string>
+    <string name="seen">Gesien</string>
+    <string name="on_life_list">Op lewenslys</string>
+    <string name="compare">Vergelyk langs mekaar</string>
+    <string name="read_about">Lees oor die %1$s</string>
+    <string name="now_on_life_list">%1$s is nou op jou lewenslys</string>
+    <string name="added_to_trip">%1$s bygevoeg by %2$s</string>
+    <string name="added_times">%1$s, %2$d keer</string>
+    <string name="removed">Waarneming van %1$s verwyder</string>
+    <string name="unknown_place">Plek onbekend</string>
+
+    <!-- home -->
+    <string name="my_life_list">My lewenslys</string>
+    <string name="newest">Nuutste: %1$s</string>
+    <string name="no_birds_yet">Nog geen voëls nie</string>
+    <string name="no_birds_yet_hint">Merk ’n voël as gesien, of voer jou lyste in</string>
+    <string name="search_hint">Soek ’n voël in Afrikaans of Engels</string>
+    <string name="identify_a_bird">Identifiseer ’n voël</string>
+    <string name="identify_steps">Stap vir stap: grootte, kleur, gedrag</string>
+    <string name="add_bird">Voeg voël by</string>
+    <string name="bird_groups">Voëlgroepe</string>
+    <string name="show_all">Wys almal</string>
+    <string name="settings">Instellings</string>
+
+    <!-- groups -->
+    <string name="region">Suider-Afrika</string>
+    <string name="open_group">Maak oop: %1$s</string>
+    <string name="all_as_list">Wys almal as ’n lys</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="page_number">Bladsy %1$d</string>
+
+    <!-- bird page -->
+    <string name="picture">Prent</string>
+    <string name="map">Kaart</string>
+    <string name="bigger_letters">Groter letters</string>
+    <string name="sexes">Geslagte</string>
+    <string name="juvenile">Jong voël</string>
+    <string name="status">Status</string>
+    <string name="habitat">Habitat</string>
+    <string name="food">Kos</string>
+    <string name="call">Roep</string>
+    <string name="no_information">Nog geen inligting nie.</string>
+    <string name="no_recording">Nog geen opname van die roep nie.</string>
+    <string name="play_call">Speel die roep</string>
+    <string name="stop_call">Stop die roep</string>
+    <string name="occurs">Kom voor</string>
+    <string name="city">Stad</string>
+    <string name="green_present">Groen: teenwoordig</string>
+    <string name="white_breeding">Wit kol: broei</string>
+    <string name="does_not_breed">Broei nie hier nie</string>
+    <string name="range_of">Kaart: waar die %1$s voorkom</string>
+    <string name="months_present">Teenwoordig: %1$s. Broei: %2$s</string>
+    <string name="all_year">heeljaar</string>
+    <string name="never_here">nie hier nie</string>
+    <string name="my_sightings">Jou waarnemings</string>
+    <string name="add_to_trip">Voeg by reis</string>
+
+    <!-- search -->
+    <string name="recent">Onlangs gesoek</string>
+    <string name="wipe">Vee uit</string>
+    <string name="nothing_found">Geen voël gevind vir “%1$s” nie.</string>
+    <string name="did_you_mean">Bedoel jy dalk</string>
+    <string name="name_unknown">Ken jy nie die naam nie?</string>
+
+    <!-- identify -->
+    <string name="step_of">Stap %1$d van 5</string>
+    <string name="close">Maak toe</string>
+    <string name="next">Volgende</string>
+    <string name="skip">Weet nie, slaan oor</string>
+    <string name="show_birds">Wys die voëls</string>
+    <string name="start_over">Begin oor</string>
+    <string name="where">Waar het jy die voël gesien?</string>
+    <string name="where_hint">Tik op die kaart as dit êrens anders was.</string>
+    <string name="where_i_am">Waar ek nou is</string>
+    <string name="where_searching">Soek jou plek …</string>
+    <string name="where_allow">Tik om jou plek te gebruik</string>
+    <string name="where_unavailable">Kon nie jou plek kry nie. Tik om weer te probeer</string>
+    <string name="spot_on_map">Plek op die kaart</string>
+    <string name="near">Naby %1$s</string>
+    <string name="when">Wanneer was dit?</string>
+    <string name="when_hint">Party voëls is net ’n deel van die jaar hier.</string>
+    <string name="today">Vandag</string>
+    <string name="yesterday">Gister</string>
+    <string name="or_month">Of kies die maand</string>
+    <string name="how_big">Hoe groot was die voël?</string>
+    <string name="how_big_hint">Vergelyk dit met voëls wat jy ken.</string>
+    <string name="which_colours">Watter kleure het jy gesien?</string>
+    <string name="which_colours_hint">Kies tot drie. Begin by die opvallendste.</string>
+    <string name="what_doing">Wat het die voël gedoen?</string>
+    <string name="what_doing_hint">Kies wat dit die meeste gedoen het.</string>
+    <string-array name="sizes">
+        <item>Mossie of kleiner</item>
+        <item>Tussen mossie en duif</item>
+        <item>Duif</item>
+        <item>Tussen duif en hadeda</item>
+        <item>Hadeda</item>
+        <item>Groter as ’n hadeda</item>
+    </string-array>
+    <!-- in the order of BirdColour -->
+    <string-array name="colours">
+        <item>Swart</item>
+        <item>Grys</item>
+        <item>Wit</item>
+        <item>Bruin</item>
+        <item>Rooi</item>
+        <item>Oranje</item>
+        <item>Geel</item>
+        <item>Groen</item>
+        <item>Blou</item>
+    </string-array>
+    <!-- in the order of SeenAt -->
+    <string-array name="seen_at">
+        <item>Op die grond</item>
+        <item>In ’n boom of bos</item>
+        <item>In die lug</item>
+        <item>In of by water</item>
+        <item>Op ’n draad of paal</item>
+        <item>By ’n voerplek</item>
+    </string-array>
+    <string name="ask_place">Plek?</string>
+    <string name="ask_size">Grootte?</string>
+    <string name="ask_colours">Kleure?</string>
+    <string name="ask_seen_at">Gedrag?</string>
+    <plurals name="possible_birds">
+        <item quantity="one">%d moontlike voël</item>
+        <item quantity="other">%d moontlike voëls</item>
+    </plurals>
+    <string name="closest_birds">Naaste voëls</string>
+    <string name="closest_birds_hint">Niks pas heeltemal nie. Dié kom die naaste. Tik op ’n antwoord hierbo om dit te verander.</string>
+    <string name="no_birds_here">Geen voël in die gids kom dan hier voor nie.</string>
+    <string name="this_one">Dis die een</string>
+    <string name="written_down">Aangeteken</string>
+
+    <!-- life list -->
+    <string name="birds_seen">voëls gesien</string>
+    <string name="not_seen_yet">Nog nie gesien</string>
+    <string name="newest_first">Nuutste eerste</string>
+    <string name="by_group">Per voëlgroep</string>
+    <string name="mark_seen">Merk %1$s as gesien</string>
+    <string name="not_in_guide">Nog nie in die gids nie</string>
+    <string name="all_seen">Jy het elke voël in die gids gesien.</string>
+    <string name="import_lists">Voer jou lyste in</string>
+
+    <!-- trips -->
+    <string name="begin_trip">Begin reis</string>
+    <string name="begin_trip_hint">Neem jou roete op tot jy stop</string>
+    <string name="trip_recording">Roete word opgeneem</string>
+    <string name="trip_no_gps">Sonder roete: presiese plek is af</string>
+    <string name="trip_default_name">Reis</string>
+    <string name="trip_channel">Reise</string>
+    <string name="trip_notification">Tik om die reis oop te maak</string>
+    <string name="stop">Stop</string>
+    <string name="go_on">Gaan voort</string>
+    <string name="trip_saved">Reis gestoor</string>
+    <string name="trip_name">Naam van die reis</string>
+    <string name="rename_trip">Verander die naam</string>
+    <string name="no_trips">Nog geen reise nie. Tik op “Begin reis” wanneer jy ry of stap.</string>
+    <string name="trip_empty">Nog geen voëls op hierdie reis nie.</string>
+    <string name="another">Nog ’n %1$s</string>
+    <string name="is_new">Nuut</string>
+    <string name="new_birds">nuut</string>
+    <string name="times_last">%1$d keer, laas om %2$s</string>
+    <string name="times">%1$d keer</string>
+    <string name="birds_at_spot">%1$s by hierdie plek. Wys almal</string>
+    <string name="which_bird">Watter voël het jy gesien?</string>
+    <string name="already_on_trip">Reeds op hierdie reis</string>
+    <string name="all_birds">Alle voëls</string>
+    <string name="add_named">Voeg %1$s by</string>
+    <string name="new_on_life_list">%1$s is nuut op jou lewenslys</string>
+    <string name="trip_map">Kaart van die reis</string>
+    <string name="km">km</string>
+    <plurals name="birds_word">
+        <item quantity="one">voël</item>
+        <item quantity="other">voëls</item>
+    </plurals>
+    <plurals name="days_word">
+        <item quantity="one">dag</item>
+        <item quantity="other">dae</item>
+    </plurals>
+
+    <!-- settings -->
+    <string name="import_title">Bring jou lyste oor</string>
+    <string name="import_text">Kies die CSV-lêers wat jy uit jou ander voëlapp uitgevoer het. Jy kan almal saam kies: jou lewenslys, die lys van reise, en elke reis se voëls. Dieselfde voël word nooit twee keer bygevoeg nie.</string>
+    <string name="import_choose">Kies lêers</string>
+    <string name="import_busy">Lees jou lyste …</string>
+    <string name="import_done">%1$s en %2$s bygevoeg.</string>
+    <plurals name="sightings">
+        <item quantity="one">%d waarneming</item>
+        <item quantity="other">%d waarnemings</item>
+    </plurals>
+    <plurals name="trips">
+        <item quantity="one">%d reis</item>
+        <item quantity="other">%d reise</item>
+    </plurals>
+    <plurals name="import_already">
+        <item quantity="one">%d waarneming was reeds hier.</item>
+        <item quantity="other">%d waarnemings was reeds hier.</item>
+    </plurals>
+    <plurals name="import_unreadable">
+        <item quantity="one">%d ry kon nie gelees word nie.</item>
+        <item quantity="other">%d rye kon nie gelees word nie.</item>
+    </plurals>
+    <string name="import_wrong_file">Een van dié lêers is nie ’n lys wat ek kan lees nie. Niks is bygevoeg nie.</string>
+    <string name="import_no_picker">Hierdie foon het nie ’n app om lêers mee te kies nie.</string>
+    <string name="import_failed">Kon nie die lêers oopmaak nie. Niks is bygevoeg nie.</string>
+    <string name="about_data">Oor die inligting</string>
+    <string name="about_data_text">Die gids het nou %1$d voëls, en dit is toetsdata. Moet nog nie op die teks, kaarte of maande staatmaak nie.</string>
+    <string name="about_map">Kaartbuitelyne: Natural Earth. Lettertipes: Figtree en Bricolage Grotesque (SIL OFL).</string>
+</resources>
